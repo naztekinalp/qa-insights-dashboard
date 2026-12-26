@@ -1,0 +1,12 @@
+{
+  "qualityScore": 87,
+  "criticalBugs": 0,
+  "openRisks": 3,
+  "coverage": 84,
+  "releaseStatus": "GO",
+  "modules": [
+    { "name": "Payments", "coverage": 72 },
+    { "name": "Auth", "coverage": 94 },
+    { "name": "Checkout", "coverage": 81 }
+  ]
+}
