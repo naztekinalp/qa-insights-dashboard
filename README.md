@@ -12,6 +12,10 @@ Built for QA Leads and Engineering Managers who want stakeholders to understand 
 
 ---
 
+![Dashboard](screenshots/dashboard.svg)
+
+---
+
 ## Features
 
 - Overall Quality Score (0–100)
@@ -51,6 +55,7 @@ src/
 data/
   metrics.json  # Sample data
 index.html      # Visual demo
+screenshots/    # Product visuals
 ```
 
 ## Tech
