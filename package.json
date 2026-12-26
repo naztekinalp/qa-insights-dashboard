@@ -1,0 +1,8 @@
+{
+  "name": "qa-insights-dashboard",
+  "version": "1.0.0",
+  "description": "QA Insights Dashboard - quality score, risk, coverage, release readiness",
+  "scripts": {
+    "demo": "open index.html"
+  }
+}
