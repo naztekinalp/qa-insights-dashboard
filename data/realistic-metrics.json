@@ -1,0 +1,17 @@
+{
+  "qualityScore": 84,
+  "criticalBugs": 0,
+  "openRisks": 1,
+  "coverage": 79,
+  "releaseStatus": "CONDITIONAL GO",
+  "modules": [
+    { "name": "Payments", "coverage": 62 },
+    { "name": "Auth", "coverage": 91 },
+    { "name": "Checkout", "coverage": 71 },
+    { "name": "Reporting", "coverage": 45 }
+  ],
+  "recentFailures": [
+    "Payment retry concurrent test flaky on CI",
+    "Promo code edge case on mobile"
+  ]
+}
