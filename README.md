@@ -4,6 +4,7 @@
 
 ![Dashboard](https://img.shields.io/badge/type-product-blue)
 ![Live Demo](https://img.shields.io/badge/demo-available-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
 ![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
 
 A clean, product-grade dashboard that shows quality score, risk, coverage, and release readiness at a glance.
@@ -11,6 +12,10 @@ A clean, product-grade dashboard that shows quality score, risk, coverage, and r
 Built for QA Leads and Engineering Managers who want stakeholders to understand quality without reading long reports.
 
 ---
+
+## Screenshots
+
+![Metrics Overview](screenshots/metrics-overview.svg)
 
 ![Dashboard](screenshots/dashboard.svg)
 
@@ -31,6 +36,17 @@ Built for QA Leads and Engineering Managers who want stakeholders to understand 
 Open `index.html` in any browser — no setup required.
 
 Or host it on GitHub Pages in one click.
+
+## Example View
+
+| Metric         | Value      | Trend |
+|----------------|------------|-------|
+| Quality Score  | 87         | ↑     |
+| Open Risks     | 4          | ↓     |
+| Coverage       | 81%        | →     |
+| Release Status | Conditional| -     |
+
+Stakeholders see the signal immediately.
 
 ## Quick Start
 
