@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QA Insights Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-50">
+  <div class="max-w-6xl mx-auto p-6">
+    <h1 class="text-3xl font-bold mb-6">QA Insights Dashboard</h1>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="text-sm text-gray-500">Overall Quality Score</div>
+        <div class="text-4xl font-bold text-green-600">87%</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="text-sm text-gray-500">Open Critical Bugs</div>
+        <div class="text-4xl font-bold text-red-500">3</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="text-sm text-gray-500">Release Readiness</div>
+        <div class="text-4xl font-bold text-blue-600">Ready</div>
+      </div>
+    </div>
+    <div class="bg-white p-6 rounded-xl shadow">
+      <canvas id="coverageChart" height="100"></canvas>
+    </div>
+  </div>
+  <script>
+    new Chart(document.getElementById('coverageChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Auth', 'Payments', 'Dashboard', 'API', 'Notifications'],
+        datasets: [{ label: 'Coverage %', data: [92, 78, 85, 95, 70], backgroundColor: '#10b981' }]
+      }
+    });
+  </script>
+</body>
+</html>
