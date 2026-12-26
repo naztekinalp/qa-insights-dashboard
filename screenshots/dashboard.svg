@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <text x="40" y="50" fill="#e2e8f0" font-size="24" font-family="system-ui">QA Insights</text>
+  <rect x="40" y="100" width="220" height="140" rx="8" fill="#1e293b"/>
+  <text x="60" y="150" fill="#22c55e" font-size="32" font-family="system-ui">87</text>
+  <text x="60" y="180" fill="#94a3b8" font-size="14" font-family="system-ui">Quality Score</text>
+  <rect x="290" y="100" width="220" height="140" rx="8" fill="#1e293b"/>
+  <text x="310" y="150" fill="#e2e8f0" font-size="18" font-family="system-ui">Coverage</text>
+  <text x="310" y="180" fill="#38bdf8" font-size="24" font-family="system-ui">84%</text>
+  <rect x="540" y="100" width="220" height="140" rx="8" fill="#1e293b"/>
+  <text x="560" y="150" fill="#22c55e" font-size="18" font-family="system-ui">GO</text>
+  <text x="560" y="180" fill="#94a3b8" font-size="14" font-family="system-ui">Release Ready</text>
+</svg>
