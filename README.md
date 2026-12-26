@@ -1,27 +1,47 @@
 # QA Insights Dashboard
 
-A clean, product-style dashboard for visualizing quality metrics, risk scores, and release readiness.
+> One screen for everything that matters about quality.
 
-## Features
-- Overall Quality Score
-- Test Coverage by Module
-- Risk Heatmap
-- Recent Failures
-- Release Readiness Checklist
+![Dashboard](https://img.shields.io/badge/type-product-blue)
+![Live Demo](https://img.shields.io/badge/demo-available-brightgreen)
 
-## Tech Stack
-- HTML + Tailwind CSS (static, easy to host)
-- Chart.js for visualizations
-- Sample data (easily replaceable with real API)
-
-## Preview
-Open `index.html` in a browser or host it on GitHub Pages.
-
-## Roadmap
-- [ ] Connect to real test results (Cypress / Playwright / CI)
-- [ ] Add authentication
-- [ ] Export PDF reports
-- [ ] AI-powered risk insights
+A clean, product-grade dashboard that shows quality score, risk, coverage, and release readiness at a glance.
 
 ---
-*Built as a portfolio piece for modern Quality Engineering.*
+
+## Features
+
+- Overall Quality Score
+- Critical bugs & open risks
+- Coverage by module (chart)
+- Release readiness status
+- Recent failures
+- Designed to be embedded or used standalone
+
+## Live Demo
+
+Open `index.html` in any browser — no setup required.
+
+## Tech
+
+- Tailwind CSS
+- Chart.js
+- Pure static (easy to host on GitHub Pages, Vercel, Netlify)
+
+## Roadmap
+
+- [ ] Real data connectors (Cypress, Playwright, CI)
+- [ ] Authentication & multi-team support
+- [ ] PDF export
+- [ ] AI-generated insights
+- [ ] Dark mode & custom branding
+
+## Who it's for
+
+- QA Leads who need a single source of truth
+- Teams that want stakeholders to understand quality without reading reports
+- Anyone building a modern quality culture
+
+---
+
+**Naz Tekinalp** — Making quality visible.
