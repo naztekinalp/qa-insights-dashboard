@@ -1,60 +1,54 @@
 # QA Insights Dashboard
 
-> One screen for everything that matters about quality.
+<p align="center">
+  <img src="https://img.shields.io/badge/type-product-blue" alt="Product">
+  <img src="https://img.shields.io/badge/demo-available-brightgreen" alt="Demo">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
+  <img src="https://img.shields.io/badge/TypeScript-blue" alt="TypeScript">
+</p>
 
-![Dashboard](https://img.shields.io/badge/type-product-blue)
-![Live Demo](https://img.shields.io/badge/demo-available-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
+<p align="center">
+  <strong>One screen for everything that matters about quality.</strong>
+</p>
+
+---
 
 A clean, product-grade dashboard that shows quality score, risk, coverage, and release readiness at a glance.
 
-Built for QA Leads and Engineering Managers who want stakeholders to understand quality without reading long reports.
-
----
-
-## Screenshots
-
-![Metrics Overview](screenshots/metrics-overview.svg)
+Built for QA Leads and Engineering Managers who need stakeholders to understand quality without reading long reports.
 
 ![Dashboard](screenshots/dashboard.svg)
 
----
+## Why It Exists
 
-## Features
+Quality information is usually scattered across multiple tools and documents. Stakeholders either ignore it or spend time interpreting it.
+
+QA Insights Dashboard puts the signal that matters in one place so decisions can be made faster.
+
+## Key Capabilities
 
 - Overall Quality Score (0–100)
-- Critical bugs & open risks
+- Critical bugs and open risks
 - Coverage by module
 - Release readiness status (GO / Conditional / No-Go)
-- Recent failures
-- TypeScript helpers for score, status, and alerts
-- Designed to be embedded or used standalone
+- Recent failures and alerts
+- TypeScript helpers for score calculation and status rules
 
 ## Live Demo
 
-Open `index.html` in any browser — no setup required.
+```bash
+open index.html
+```
 
-Or host it on GitHub Pages in one click.
-
-## Example View
-
-| Metric         | Value      | Trend |
-|----------------|------------|-------|
-| Quality Score  | 87         | ↑     |
-| Open Risks     | 4          | ↓     |
-| Coverage       | 81%        | →     |
-| Release Status | Conditional| -     |
-
-Stakeholders see the signal immediately.
+No setup required. Or host it on GitHub Pages.
 
 ## Quick Start
 
 ```bash
-# Demo
+# Visual demo
 open index.html
 
-# Or use the TypeScript helpers
+# Use the TypeScript helpers
 npm install
 npx ts-node src/score.ts
 ```
@@ -74,25 +68,23 @@ index.html      # Visual demo
 screenshots/    # Product visuals
 ```
 
-## Tech
-
-- TypeScript
-- Tailwind CSS + Chart.js (demo)
-- Static-first (easy to host anywhere)
-
 ## Roadmap
 
-- [ ] Real data connectors (Playwright, CI, Jira)
-- [ ] Authentication & multi-team support
-- [ ] PDF export
-- [ ] AI-generated insights
-- [ ] Dark mode & custom branding
+- Real data connectors (Playwright, CI, Jira)
+- Authentication and multi-team support
+- PDF export
+- AI-generated insights
+- Custom branding
 
-## Who it's for
+## Who It's For
 
 - QA Leads who need a single source of truth
 - Teams that want stakeholders to understand quality without reading reports
 - Anyone building a modern quality culture
+
+## License
+
+MIT
 
 ---
 
